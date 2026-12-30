@@ -23,6 +23,10 @@ Instead of passive screen time, kids become active readers who unlock AR charact
 2. Guided Story Mode (WebAR): Uses device cameras (getUserMedia / WebXR / MindAR / Three.js) to overlay 2D/3D animated characters and props onto real-world surfaces as the child reads.
 3. Creator Sandbox Mode: AR face/room filters, virtual stickers, and fill-in-the-blank word prompts allowing kids and families to create, enact, and locally save custom stories.
 4. Cross-Platform PWA: Zero app-store friction—installable directly onto iOS, Android, ChromeOS, Windows, and Mac via Progressive Web App standards.
+5. **Living Room TV Casting (Second-Screen Mode):** Cast the story stage to a smart TV (via Chromecast, AirPlay, or browser mirroring) so animated characters appear life-sized on the television while the phone or tablet acts as the interactive reading book and filter controller.
+
+
+
 
 🛠️ Looking for Collaborators & Contributors!
 
